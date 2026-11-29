@@ -29,6 +29,22 @@ Meu principal objetivo é transformar processos operacionais em soluções escal
 ---
 
 # 📂 Projetos em Destaque
+## ⚡ Previsão da Curva de Carga de Energia Elétrica e Projeção Decenal
+
+Modelagem preditiva de séries temporais horárias e projeção estratégica de demanda de longo prazo (2026–2035) para o subsistema Sudeste/Centro-Oeste do setor elétrico brasileiro, integrando sensibilidade termodinâmica, sazonalidade operacional e indicadores macroeconômicos (IBC-Br).
+
+**Principais Resultados**
+- **97,44% de acurácia média** (MAPE de 2,56%) com `HistGradientBoosting` na validação cega de 2025
+- **Redução de 50,2% no erro** em comparação ao modelo baseline de persistência semanal
+- **26.301 registros horários contínuos** unificados a partir de dados públicos abertos (ONS, INMET e Banco Central)
+- **Projeção estratégica decenal (2026–2035)** alinhada às diretrizes do Plano Decenal de Expansão de Energia (PDE/EPE)
+
+**Tecnologias**  
+Python • Pandas • NumPy • Scikit-Learn • HistGradientBoosting • Matplotlib
+
+🔗 [**Acessar Projeto**](https://github.com/vanessabfabri/brazil-energy-load-forecasting)
+
+---
 
 ## 🤖 RPA – Cadastro de Autoconsumo Remoto
 
