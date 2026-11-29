@@ -42,7 +42,7 @@ End-to-end time-series predictive modeling and 10-year strategic demand projecti
 **Tech Stack**  
 Python • Pandas • NumPy • Scikit-Learn • HistGradientBoosting • Matplotlib
 
-🔗 [**View Project**](https://github.com/vanessabfabri/electric-load-forecasting)
+🔗 [**View Project**](https://github.com/vanessabfabri/brazil-electric-load-forecasting)
 
 ---
 
