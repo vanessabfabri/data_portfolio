@@ -29,6 +29,7 @@ Meu principal objetivo é transformar processos operacionais em soluções escal
 ---
 
 # 📂 Projetos em Destaque
+
 ## ⚡ Previsão da Curva de Carga de Energia Elétrica e Projeção Decenal
 
 Modelagem preditiva de séries temporais horárias e projeção estratégica de demanda de longo prazo (2026–2035) para o subsistema Sudeste/Centro-Oeste do setor elétrico brasileiro, integrando sensibilidade termodinâmica, sazonalidade operacional e indicadores macroeconômicos (IBC-Br).
@@ -59,7 +60,7 @@ Automação ponta a ponta desenvolvida em Python para otimizar um processo opera
 **Tecnologias**  
 Python • Pandas • SAP GUI Scripting • Selenium • Power BI • Automação de Outlook
 
-🔗 **Acessar Projeto**
+🔗 [**Acessar Projeto**](https://github.com/vanessabfabri/rpa-remote-self-consumption-registration/tree/main)
 
 ---
 
@@ -70,7 +71,7 @@ Projeto de análise financeira focado na coleta, tratamento e visualização de 
 **Tecnologias**  
 Python • Pandas • yFinance • BeautifulSoup • Matplotlib
 
-🔗 **Acessar Projeto**
+🔗 [**Acessar Projeto**](https://github.com/vanessabfabri/extracting-visualizing-stock-data)
 
 ---
 
@@ -81,7 +82,7 @@ Projeto de Business Intelligence focado na automação do processo de ETL e na g
 **Tecnologias**  
 Python • Pandas • XlsxWriter • Excel • Google Colab
 
-🔗 **Acessar Projeto**
+🔗 [**Acessar Projeto**](https://github.com/vanessabfabri/xbox-game-pass-sales-dashboard)
 
 ---
 
