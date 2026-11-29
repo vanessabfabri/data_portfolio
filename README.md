@@ -29,6 +29,23 @@ My primary goal is to transform operational processes into scalable, data-driven
 
 # 📂 Featured Projects
 
+## ⚡ Electric Load Curve Forecasting & 10-Year Projection
+
+End-to-end time-series predictive modeling and 10-year strategic demand projection (2026–2035) for Brazil's Southeast/Central-West power subsystem, integrating thermodynamic sensitivity, operational seasonality, and macroeconomic indicators (IBC-Br).
+
+**Highlights**
+- **97.44% mean accuracy** (2.56% MAPE) with `HistGradientBoosting` on unseen 2025 test data
+- **50.2% error reduction** compared to the weekly persistence heuristic baseline
+- **26,301 continuous hourly records** unified from open public data (ONS, INMET, and Central Bank of Brazil)
+- **10-year strategic demand scenarios (2026–2035)** aligned with Brazil's Ten-Year Energy Expansion Plan (PDE/EPE)
+
+**Tech Stack**  
+Python • Pandas • NumPy • Scikit-Learn • HistGradientBoosting • Matplotlib
+
+🔗 [**View Project**](https://github.com/vanessabfabri/electric-load-forecasting)
+
+---
+
 ## 🤖 Remote Self-Consumption Registration RPA
 
 End-to-end automation developed in Python to automate a high-volume operational workflow involving data extraction, web scraping, system integration, reporting, and automated notifications.
